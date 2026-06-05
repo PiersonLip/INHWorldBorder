@@ -1,0 +1,4 @@
+/demo_server/*
+__pycache__/
+demo*
+*test*
